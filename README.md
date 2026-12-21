@@ -14,7 +14,6 @@ I'm a Python developer in Madrid. At **IGNIS** I lead software development for t
       <p>A fast MySQL and MariaDB driver for Python, written in Rust. DB-API 2.0 and asyncio, SQLAlchemy and Django, with reads 3.3× faster than mysqlclient.</p>
       <p>
         <a href="https://pypi.org/project/rustmy/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/rustmy?style=flat-square&label=PyPI&color=f97316"></a>
-        <a href="https://pypistats.org/packages/rustmy"><img alt="Downloads" src="https://img.shields.io/pypi/dm/rustmy?style=flat-square&label=downloads&color=f97316"></a>
         <a href="https://m4rc0sx.github.io/rustmy/"><img alt="Documentation" src="https://img.shields.io/badge/docs-read-f97316?style=flat-square"></a>
       </p>
     </td>
