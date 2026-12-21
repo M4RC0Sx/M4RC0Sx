@@ -22,7 +22,6 @@ I'm a Python developer in Madrid. At **IGNIS** I lead software development for t
       <p>An unofficial Python client for the REE-ESIOS API: indicators and archives as typed objects, sync and async clients, retries and a CLI.</p>
       <p>
         <a href="https://pypi.org/project/esiosapy/"><img alt="PyPI version" src="https://img.shields.io/pypi/v/esiosapy?style=flat-square&label=PyPI&color=16a34a"></a>
-        <a href="https://pypistats.org/packages/esiosapy"><img alt="Downloads" src="https://img.shields.io/pypi/dm/esiosapy?style=flat-square&label=downloads&color=16a34a"></a>
         <a href="https://m4rc0sx.github.io/esiosapy/"><img alt="Documentation" src="https://img.shields.io/badge/docs-read-16a34a?style=flat-square"></a>
       </p>
     </td>
